@@ -1,0 +1,22 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.0.31903.59
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "WoodFinish", "WoodFinish.csproj", "{EBF13BC3-CBC2-48C1-8D1A-391EDAEA129A}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{EBF13BC3-CBC2-48C1-8D1A-391EDAEA129A}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{EBF13BC3-CBC2-48C1-8D1A-391EDAEA129A}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{EBF13BC3-CBC2-48C1-8D1A-391EDAEA129A}.Release|Any CPU.ActiveCfg = Debug|Any CPU
+		{EBF13BC3-CBC2-48C1-8D1A-391EDAEA129A}.Release|Any CPU.Build.0 = Debug|Any CPU
+	EndGlobalSection
+EndGlobal

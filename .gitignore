@@ -1,0 +1,27 @@
+# Godot
+.godot/
+.mono/
+*.translation
+export/
+export_presets.cfg
+
+# .NET
+bin/
+obj/
+*.user
+.vs/
+
+# Secrets and local settings never belong in this repo.
+# The app keeps the Claude API key encrypted in %APPDATA%\WoodFinish\settings.json.
+.env
+*.secret
+*.key
+settings.local.json
+
+# Your own CAD exports used for trying things out
+samples/*
+!samples/README.md
+!samples/bookshelf.obj
+
+# Editor settings with paths of this machine
+.vscode/

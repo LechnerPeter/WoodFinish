@@ -1,0 +1,17 @@
+<Project Sdk="Godot.NET.Sdk/4.7.2">
+  <PropertyGroup>
+    <TargetFramework>net8.0</TargetFramework>
+    <EnableDynamicLoading>true</EnableDynamicLoading>
+    <RootNamespace>WoodFinish</RootNamespace>
+    <Nullable>enable</Nullable>
+    <LangVersion>12.0</LangVersion>
+    <!-- CS8618: non-nullable field uninitialised (Godot nodes are assigned in _Ready). CS1591: missing XML docs. -->
+    <NoWarn>$(NoWarn);CS8618;CS1591</NoWarn>
+  </PropertyGroup>
+  <ItemGroup>
+    <!-- Official Anthropic SDK: Claude writes the task list, shopping list, tools list and the web page. -->
+    <PackageReference Include="Anthropic" Version="13.20.0" />
+    <!-- Windows DPAPI: the API key is stored encrypted in the user profile, never in this repo. -->
+    <PackageReference Include="System.Security.Cryptography.ProtectedData" Version="8.0.0" />
+  </ItemGroup>
+</Project>
